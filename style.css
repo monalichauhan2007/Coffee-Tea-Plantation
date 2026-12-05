@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Lora:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20,400,0,0');
+
+:root {
+  /* Warm Coffee Pastel Palette */
+  --coffee-bg: #F4EAE0;        /* Warm Creamy Latte background */
+  --coffee-surface: #FBF7F2;   /* Milk Foam card surface */
+  --coffee-soft: #EADBC8;      /* Cappuccino pastel tint */
+  --coffee-border: #DECBB7;    /* Soft Mocha border */
+  
+  --espresso-dark: #2C1E16;    /* Rich Espresso text */
+  --cocoa-muted: #695040;      /* Warm Cocoa secondary text */
+  --roast-accent: #6F4E37;     /* Classic Coffee Brown button */
+  --roast-hover: #583D2A;      /* Darker Roast hover */
+  --caramel-accent: #A67B5B;   /* Caramel Latte button */
+  --caramel-hover: #8C6345;    /* Darker Caramel hover */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--coffee-bg);
+  color: var(--espresso-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Lora', Georgia, serif;
+  color: var(--espresso-dark);
+}
+
+.material-symbols-outlined {
+  font-size: 20px;
+  vertical-align: middle;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+header {
+  background-color: rgba(244, 234, 224, 0.95);
+  border-bottom: 1px solid var(--coffee-border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.brand {
+  font-family: 'Lora', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--espresso-dark);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  font-size: 0.9rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--cocoa-muted);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--espresso-dark);
+}
+
+/* Sections */
+section {
+  padding: 52px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.section-title h2 {
+  font-size: 1.85rem;
+  margin-bottom: 8px;
+}
+
+.section-title p {
+  color: var(--cocoa-muted);
+  font-size: 0.95rem;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--coffee-border);
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  margin-bottom: 14px;
+  line-height: 1.25;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  color: var(--cocoa-muted);
+  font-size: 1rem;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-sell {
+  background-color: var(--roast-accent);
+  color: #FFFFFF;
+}
+
+.btn-sell:hover {
+  background-color: var(--roast-hover);
+}
+
+.btn-buy {
+  background-color: var(--caramel-accent);
+  color: #FFFFFF;
+}
+
+.btn-buy:hover {
+  background-color: var(--caramel-hover);
+}
+
+/* Grid & Cards */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background-color: var(--coffee-surface);
+  border: 1px solid var(--coffee-border);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.card ul {
+  padding-left: 18px;
+  color: var(--cocoa-muted);
+  font-size: 0.9rem;
+}
+
+.card li {
+  margin-bottom: 8px;
+}
+
+/* Forms */
+.sell-card {
+  border-top: 4px solid var(--roast-accent);
+}
+
+.buy-card {
+  border-top: 4px solid var(--caramel-accent);
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--espresso-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--coffee-border);
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  color: var(--espresso-dark);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--roast-accent);
+}
+
+/* Directory Tabs & Items */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  padding: 10px 20px;
+  border: 1px solid var(--coffee-border);
+  background-color: var(--coffee-surface);
+  color: var(--cocoa-muted);
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background-color: var(--roast-accent);
+  color: #FFFFFF;
+  border-color: var(--roast-accent);
+}
+
+.listing-item {
+  background-color: var(--coffee-surface);
+  border: 1px solid var(--coffee-border);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.listing-meta {
+  font-size: 0.85rem;
+  color: var(--cocoa-muted);
+  margin-top: 4px;
+}
+
+.listing-price {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--roast-accent);
+  text-align: right;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: var(--coffee-soft);
+  color: var(--espresso-dark);
+  margin-bottom: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 32px 0;
+  border-top: 1px solid var(--coffee-border);
+  color: var(--cocoa-muted);
+  font-size: 0.85rem;
+}
+
+/* Toast message */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--espresso-dark);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  z-index: 50;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .listing-price {
+    text-align: left;
+  }
+}
